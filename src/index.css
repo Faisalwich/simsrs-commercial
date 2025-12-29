@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- GAYA KHUSUS CETAK (PRINT) --- */
+@media print {
+  /* Sembunyikan semua elemen yang punya kelas 'no-print' */
+  .no-print,
+  aside,
+  button,
+  input,
+  select {
+    display: none !important;
+  }
+
+  /* Atur kertas invoice agar memenuhi kertas A4 */
+  #invoice-area {
+    display: block !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    background: white;
+    font-size: 12pt;
+    color: black;
+    border: none !important;
+    box-shadow: none !important;
+    z-index: 9999;
+  }
+
+  /* Hilangkan scrollbar */
+  body {
+    overflow: hidden;
+  }
+}
